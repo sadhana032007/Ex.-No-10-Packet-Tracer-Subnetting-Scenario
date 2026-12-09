@@ -1,5 +1,5 @@
 # Ex. No: 10 – Packet Tracer: Subnetting Scenario
-# Date: ___________
+# Date: 09/12/2026
 ________________________________________<br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -18,6 +18,8 @@ ________________________________________<br>
 ________________________________________
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 serial link, each router connected to two switches with PCs attached.)<br>
+<img width="960" height="569" alt="image" src="https://github.com/user-attachments/assets/8da808ad-b0e3-4f7c-8a71-6aa1d63f0914" />
+
 ________________________________________
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -113,7 +115,16 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
+<img width="960" height="554" alt="image" src="https://github.com/user-attachments/assets/7a735bce-9bdc-429c-b4eb-0a5da517fd7f" />
+<img width="938" height="497" alt="image" src="https://github.com/user-attachments/assets/ecb26cae-ed80-4967-a5ec-92291802f020" />
+<img width="960" height="564" alt="image" src="https://github.com/user-attachments/assets/96b192e1-c6f1-4b66-a7b0-0bfdd2353c51" />
+
+
 •	Successful pings PC ↔ PC<br>
+<img width="960" height="564" alt="image" src="https://github.com/user-attachments/assets/194ad86f-ab9f-40e1-aef9-16952111bd08" />
+<img width="960" height="593" alt="image" src="https://github.com/user-attachments/assets/1a25cfd5-0c81-4d6b-97bf-48d6c1e60cc1" />
+
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Routers, switches, and PCs were configured with correct addressing. Connectivity within LANs and across WAN was verified.
